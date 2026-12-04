@@ -26,8 +26,8 @@
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 903,
-      "sha256": "4a0f16807716749d20877b4d70e6f4d2ff426f0931a522e502d8f5148481e58a"
+      "bytes": 910,
+      "sha256": "c71b93671add77f0395facf8e78d63d6d2827fa5631b8a10134b502f7ea52d75"
     },
     {
       "path": "CHANGELOG.md",
