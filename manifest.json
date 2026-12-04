@@ -1,0 +1,228 @@
+{
+  "name": "preapexis-claude-config",
+  "version": "1.0.0",
+  "generated": "2026-12-01",
+  "requires": {
+    "node": ">=18",
+    "claudeCode": ">=2.1.0",
+    "os": "Windows",
+    "powershell": ">=5.1",
+    "git": "optional"
+  },
+  "plugins": [
+    {
+      "name": "ponytail",
+      "marketplace": "DietrichGebert/ponytail",
+      "install": "/plugin install ponytail@ponytail",
+      "bundled": false
+    },
+    {
+      "name": "caveman",
+      "marketplace": "JuliusBrussee/caveman",
+      "install": "/plugin install caveman@caveman",
+      "bundled": false
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 903,
+      "sha256": "4a0f16807716749d20877b4d70e6f4d2ff426f0931a522e502d8f5148481e58a"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 2286,
+      "sha256": "071915b13a348fbaaef8bd05adf8348c2a020973fa0a766472f9db16fb99aaa4"
+    },
+    {
+      "path": "QUICKSTART.md",
+      "bytes": 2832,
+      "sha256": "25efde67ea3dd15917b6fb93a8a8ef577c62b3dc510697e4bcb47bbd168586ab"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11089,
+      "sha256": "b53e6f357e55e60a1ea0c38175da8fda22b838d12fda68587e3debdd7ccec8ed"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "config/CLAUDE.md",
+      "bytes": 5401,
+      "sha256": "e21ce5f28b5c3a1c8da8255ee59a8e2d041a014e56b370e1cae60c186dd8a340"
+    },
+    {
+      "path": "config/OPTIMIZATION.md",
+      "bytes": 5772,
+      "sha256": "256bb8f7a9b08622e5d838aa80b12cc8bceba2f18c620698e970e58e48a45358"
+    },
+    {
+      "path": "config/agents/architect.md",
+      "bytes": 1134,
+      "sha256": "c24cb5d9e7076f8e39a2de6c53ce6006101b24432a0f3cfadf30ef314081fcaa"
+    },
+    {
+      "path": "config/agents/critic.md",
+      "bytes": 1098,
+      "sha256": "cac48c9e7bc5b7ef3a0adae1b7637c8af22fab5666ec0989e1c1d1ec2c20cd82"
+    },
+    {
+      "path": "config/agents/debugger.md",
+      "bytes": 768,
+      "sha256": "874bb22ce5666962e58ebc67a9a2da4276908a4bc88c788f0dc6ea674b70903d"
+    },
+    {
+      "path": "config/agents/developer.md",
+      "bytes": 749,
+      "sha256": "9174977313fd612b37a915fb7d8b4542ef336ece8b81a2557b4974357d4f95c1"
+    },
+    {
+      "path": "config/agents/explorer.md",
+      "bytes": 728,
+      "sha256": "4bfb65ead4cb3870df926b0233fb8393feb8a2289fdf8f12a2c3f2925e7440dd"
+    },
+    {
+      "path": "config/agents/jester.md",
+      "bytes": 1177,
+      "sha256": "1f1e4f666c0297f727875a149758aea8a5facf00d4ded69da9698f5687bbc7ba"
+    },
+    {
+      "path": "config/agents/pragmatist.md",
+      "bytes": 1162,
+      "sha256": "6764d8a4e0c9cb24a411d98f86ce7e9c316bffb54abaf3da09d3868b050e1a89"
+    },
+    {
+      "path": "config/agents/researcher.md",
+      "bytes": 856,
+      "sha256": "6f4decfc5831af041fbd887dbc4645400d014c1203dd08d99190a440f89e2b91"
+    },
+    {
+      "path": "config/agents/reviewer.md",
+      "bytes": 733,
+      "sha256": "94ed40a9f3e948bf14f25966442b6a9356aa49e65b515b0da789245f6169b0ea"
+    },
+    {
+      "path": "config/agents/tester.md",
+      "bytes": 767,
+      "sha256": "53e6d36de0073f1eb1891e628893ad9bb646046535f90126983f6d1e2f2a75b1"
+    },
+    {
+      "path": "config/commands/council.md",
+      "bytes": 3874,
+      "sha256": "6158e252603424854e23e6083ae86de15fef63470bde821930fab0df60ed3488"
+    },
+    {
+      "path": "config/commands/orchestrate.md",
+      "bytes": 2124,
+      "sha256": "ff2558d8e52b915636b1471b160be96336a47d2354b9ac45b6c11843a1737608"
+    },
+    {
+      "path": "config/commands/summary.md",
+      "bytes": 703,
+      "sha256": "ef62efdf1e287c7266a17da3ba922bc038bffd21634b7a86c5dd403b2fff9fc3"
+    },
+    {
+      "path": "config/hooks/README.md",
+      "bytes": 14700,
+      "sha256": "8c086f8c9c86c43db0f15f21b19a90ff07d8336bad1f0549fbc8ef8f9081bee4"
+    },
+    {
+      "path": "config/hooks/_register.cjs",
+      "bytes": 2367,
+      "sha256": "74496534f9edee3bed069dd61ad5cedac79291ea1e44b55ddc6801a4ca7581da"
+    },
+    {
+      "path": "config/hooks/_selftest.cjs",
+      "bytes": 19570,
+      "sha256": "20bf2b6257151b75e271da195a095b767977c693fd4d199ca2ee35d0ffd462b9"
+    },
+    {
+      "path": "config/hooks/agent-logger.cjs",
+      "bytes": 2757,
+      "sha256": "ae3513ec3274abf87a573a0a9d7b14e49dc3ac037ede7c305d43ddef0e1ad46b"
+    },
+    {
+      "path": "config/hooks/agent-summary.cjs",
+      "bytes": 2906,
+      "sha256": "6555d3f5ebcf3caeeff879a490a1791d50553c0fb5aaf13a3927036076855b89"
+    },
+    {
+      "path": "config/hooks/format-code.cjs",
+      "bytes": 4561,
+      "sha256": "ed131f5a177853687763d656448b611c81cb6ee960ecb111fa401ba1eaa8c595"
+    },
+    {
+      "path": "config/hooks/lib.cjs",
+      "bytes": 7303,
+      "sha256": "7f5d4bfde1d831cffad36380376e4d58f416a6ea161a689332d5f046d3e1ffa2"
+    },
+    {
+      "path": "config/hooks/notify.cjs",
+      "bytes": 2805,
+      "sha256": "617c3c7883e5df127661d1b53ee4c996846b92dc8888ec1bdf83172ddacbc749"
+    },
+    {
+      "path": "config/hooks/preserve-context.cjs",
+      "bytes": 3006,
+      "sha256": "43354ae1d84cdaaa3fb0556644987f052c6fa02d509c8ce38aa49ea0f6a30adb"
+    },
+    {
+      "path": "config/hooks/protect-files.cjs",
+      "bytes": 4391,
+      "sha256": "bfa06d74a93071e916e750c12af83d3ae6549600bcb417523d0dad31b57be160"
+    },
+    {
+      "path": "config/hooks/quality-gate.cjs",
+      "bytes": 6475,
+      "sha256": "8afd19091205f65f1ebe34ae1977a9ff70e47e8b3c6e7a99fb47b44ad598cd1e"
+    },
+    {
+      "path": "config/hooks/restore-context.cjs",
+      "bytes": 7682,
+      "sha256": "9b8dead772d56e26ee924217ca80d89a53724cb74cc4efba0456e10ff6a7d3f8"
+    },
+    {
+      "path": "config/skills/README.md",
+      "bytes": 3151,
+      "sha256": "9914f827c4849aea846c8ee6966d1e563bcd151f10d92f186af6cb0fd9428d03"
+    },
+    {
+      "path": "config/skills/frontend-design/LICENSE.txt",
+      "bytes": 10351,
+      "sha256": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549"
+    },
+    {
+      "path": "config/skills/frontend-design/SKILL.md",
+      "bytes": 8546,
+      "sha256": "b53e8ab99ab6e3716e2fd1ddedd3bb71e35730b0ea0c6458d5da7a9e547e1a9e"
+    },
+    {
+      "path": "install.ps1",
+      "bytes": 15561,
+      "sha256": "e4ba658c46565e518223b7932554cf00c5222f66bf584cbcb84bc334bd047e52"
+    },
+    {
+      "path": "settings.template.json",
+      "bytes": 1775,
+      "sha256": "df986943fea8802aeccf80fb8590b9ceff17696eb1973477271e8f410980bb4b"
+    },
+    {
+      "path": "tools/gen-manifest.cjs",
+      "bytes": 2348,
+      "sha256": "b496d32e5a2805e3bc77645b64ffeee1968d2a5fe3d00a794e62ac303cfbed40"
+    },
+    {
+      "path": "uninstall.ps1",
+      "bytes": 7357,
+      "sha256": "8edcf7d8ecdee94de149f7fb40a76cf888d63027f1a32b514383577886a7fc09"
+    },
+    {
+      "path": "verify.ps1",
+      "bytes": 6094,
+      "sha256": "fab929e92da916183ddfde6016be7dc937738433f412829d57fe07d5640fc324"
+    }
+  ]
+}

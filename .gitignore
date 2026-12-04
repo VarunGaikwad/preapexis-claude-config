@@ -1,0 +1,63 @@
+# Credentials, secrets, auth
+*.credentials.json
+credentials*
+secrets*
+*.env
+*.env.*
+.npmrc
+.pypirc
+*token*
+*apikey*
+*api_key*
+*foundry*.json
+*foundry*.env
+*foundry*.yml
+*foundry*.yaml
+
+# Personal / machine-specific settings (never the portable template)
+settings.json
+settings.local.json
+settings.*.bak*
+
+# Backups and rollback snapshots (destination-side only, never package-side)
+backups/
+*.bak
+*.backup
+*.backup-*
+backup-manifest.json
+
+# Session data, logs, transcripts, caches
+logs/
+*.log
+history.jsonl
+sessions/
+projects/
+transcripts/
+shell-snapshots/
+paste-cache/
+file-history/
+plans/
+tasks/
+teams/
+state/
+.cache/
+cache/
+plugins/
+custom-plugins/
+
+# Archives / release artifacts (built from tracked source, not tracked themselves)
+*.zip
+*.tar.gz
+*.7z
+
+# Editor / OS cruft
+.DS_Store
+Thumbs.db
+*.swp
+~$*
+
+# Local scratch / test destinations used while developing this package
+/.pi/
+/test-dest/
+/pkg-build/
+

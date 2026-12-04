@@ -1,0 +1,71 @@
+{
+  "env": {
+    "PONYTAIL_DEFAULT_MODE": "full"
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit|Bash",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/protect-files.cjs\"", "timeout": 5 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit|NotebookEdit",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/format-code.cjs\"", "timeout": 20 }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/agent-logger.cjs\"", "timeout": 5 }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/agent-logger.cjs\"", "timeout": 5 }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/quality-gate.cjs\"", "timeout": 30 }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/preserve-context.cjs\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/restore-context.cjs\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": [
+          { "type": "command", "command": "node \"__CLAUDE_DIR__/hooks/notify.cjs\"", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}
